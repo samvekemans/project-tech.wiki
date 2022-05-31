@@ -1,6 +1,7 @@
 # Database Structure
 
 ## MongoDB 
+[[/images/mongodb.png|api]]
 In week 3 zijn wij begonnen met het implementeren van MongoDB in ons project, ik had al een goed idee van wat ik wou gaan doen en ik had al een keer met Strapi gewerkt. Dit is een open source database en is enigsinds vergelijkbaar met mongoDB. Ik ben begonnen met het opzetten van de database op de mongoDB website. 
 
 Ik heb een eerst een database aangemaakt voor mijn project en heb hier een collection profiles ingezet. Ik ga alle profiles in 1 collection zetten en deze stond nu klaar. Ik had eerst wat moeite met het ophalen van data uit de database maar na een tijdje was het mij gelukt. Hierna verliep alles best wel soepel. Ik ging aan de slag met het toevoegen van een account. Na een tijdje was dit ook gelukt door de volgende regel:
