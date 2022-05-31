@@ -9,7 +9,7 @@ With this object URL you can show a preview of the image to your user.
 [[/images/web-api2.png|api]]
 Now you can see a preview of your profile picture, now if you want to change it you can press it again and you can add another picture. 
 ### the code:
-```
+```js
 const img = document.querySelector('.img');
 
 document.getElementById('pictureUser').addEventListener('change', (event) => {
@@ -19,7 +19,6 @@ document.getElementById('pictureUser').addEventListener('change', (event) => {
     img.src = imgSrc;
   }
 });
-profilePicture();
 ```
 As you can see i take the img element, after this i put a event listener on the input element and i put down a arrow function. In this arrow function i pass the event and i check if there is actualy something uploaded (check if the user didn't press cancel). Than i take the imgFile and i make the img URL with the `createObjectURL()` method. And the last step is to pass the new src to the imgSrc. 
 
