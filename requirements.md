@@ -1,7 +1,9 @@
 # Requirements List
 
-Split up your Job Stories in clear technical requirements and create a full requirement list. Try to think mostly in technical requirements. It might be a good idea to 'split' up your requirements list and categorize your requirements based on the MoSCow method.
-
-Methods that can be used for research:
-* https://cmdmethods.nl/cards/stepping-stones/requirement-list
-* https://en.wikipedia.org/wiki/MoSCoW_method
+Requirement list bij deze Job storie:
+1. De ouderen wil gemakkelijk aan kunnen geven wat hij/zij van de ander verwacht
+2. De app moet voor de ouderen eenvouding te bedienen zijn
+3. Er moet een profielfoto kunnen worden geupload
+4. Je moet een preview krijgen van de profielfoto en hem nog kunnen veranderen.
+5. De data moet als profiel in de database binnen komen.
+6. De profielen moeten worden vergeleken en de gene die bij elkaar passen moeten laten zien worden. 
