@@ -1,8 +1,5 @@
 # Application Structure
 
-Write about how you structured your server and the client / server flow.
-
-* How does the client / server flow work in your application?
-* What data gets send form the client to the server? 
-* What do you do with the data on the server? (clean / filter etc.)
-* How did you structure your routes (did you mvc)?
+## Client / server flow
+Op de client site heb ik een formulier met verschillende inputs zoals image, text, number en checkboxes. Ik verstuur deze data dan naar de server en maak er een user variable van. Deze stuur ik naar de database. 
+Hierna laat ik de users in vanuit de database op de server met een query(filters) ophalen. Deze laat ik dan weer op de client zien in een carousel.
