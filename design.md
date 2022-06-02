@@ -1,4 +1,4 @@
 # Design
 
 ## Moodboard
-[[moodboard.png]]
+[[/images/moodboard.png|moodboard]]
