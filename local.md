@@ -1,10 +1,9 @@
 # Local Dev Environment
 
-Write about your local development set-up.
 
-* What code editor do you use and why? Tried any different editor?
-* What themes and fonts are you using and why?
-* Do you use any specific extensions that you find handy?
-* Did you tweak your settings.json in your code editor do enable / disable features?
-* Do you have any custom dotfiles?
-* Did you change your CLI (shell), change your prompt, create aliases?
+## Code editor
+Ik heb gebruik gemaakt van VScode, ik heb hiermee al best wel wat ervaring en vind dit dan ook de fijnste gratis code editor. Ik heb ooit met Atom gewerkt maar toen ben ik toch weer terug gegaan op VScode. 
+
+
+## Extenties
+Ik heb gebruik gemaakt van de NodeJS extention en de EJS extention. De EJS extention was er handig bij het schrijven in de templating engine. Het had allerlei snipets die het een stuk makkelijker maakte om te schrijven.
