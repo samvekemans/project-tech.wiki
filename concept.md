@@ -10,4 +10,14 @@ Toen ik hier onderzoek naar ging doen kon ik erg weinig vinden. Het is vaak pas 
 
 Stichting senior&student doet wel iets soortgelijks. Zij matchen ouderen aan studenten voor ondersteuning en gezelschap.
 [[/images/stichting.png|api]]
-Ik vind persoonlijk dat ze het wel erg lastig maken en het niet heel erg overzichtelijk is. Wel heb ik veel gehaald uit het formulier.
+
+Het stappen plan verloopt alsvolgd:
+[[/images/stichting2.png|api]]
+Hier kun je kiezen of je het voor iemand anders doet of voor jezelf
+
+Hierna moet je allemaal informatie over jezelf invullen:
+[[/images/stichting3.png|api]]
+
+Nadat je deze informatie hebt ingevuld krijg je de andere gebruikers te zien en kan je berichten sturen. 
+
+De manier waarop deze flow verloopt lijkt mij erg fijn voor de gebruiker omdat het duidelijk en overzichtelijk is. 
