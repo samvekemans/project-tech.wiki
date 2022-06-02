@@ -20,8 +20,3 @@
 ## Client-side
 * [Progressive Enhancement](https://github.com/samvekemans/project-tech/wiki/enhancement)
 * [API's research](https://github.com/samvekemans/project-tech/wiki/api)
-
-## Meta 
-* [Feedback](https://github.com/samvekemans/project-tech/wiki/feedback)
-* [Process](https://github.com/samvekemans/project-tech/wiki/process)
-* [Resources](https://github.com/samvekemans/project-tech/wiki/resources)

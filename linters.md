@@ -1,8 +1,4 @@
 # Linters
 
-Write about how you implemented linters and how you researched them.
-
-* What linters did you research and why did you chose a specific linter to install into your project?
-* What formatters did you research and why did you chose a specific linter to install into your project?
-* How are your linters and formatters being used? Through NPM run script? With an extension in your code editor?
-* How did you configure the linters and what rules are you using?
+## eslint
+In mijn project heb ik gebruik gemaakt van eslint en prettier. Ik heb de tutorial van wes bos hierover gevolgd. Ik heb zelf ervaring met eslint en vond het hierom de beste keuze voor dit project. Ook vond ik het leuk om wes bos zijn tutorial te volgen omdat ik ook zijn javascript 30 heb gevolgd. 
