@@ -1,7 +1,3 @@
 # Deployment
 
-Write about what deployment services you researched and how you deployed your web application.
-
-* What deployment services did you look at how did you decide what deployment service to use?
-* What did you need to set-up or configurate to get your web app up and running?
-* What errors / problems did you encouter when deploying?
+In de les hebben wij ons project gedeployed op heroku, dit hebben wij gedaan doormiddel van de github pagina te koppelen aan jou heroku account. Het is hierdoor erg makkelijk om aanpassingen te pushen naar een live applicatie. Ik vond het leuk om meer te weten te komen over het deployen van websites omdat ik hier eerder nog geen duidelijke uitleg over had gekregen. 
