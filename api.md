@@ -21,6 +21,41 @@ document.getElementById('pictureUser').addEventListener('change', (event) => {
 ```
 Hier neem ik het imgElement in een variabele. Hierna pak ik de pictureInput en zey ik hierop een `eventListener` ik maak gebruik van het change event en hiermee zie je dus of er iets aan de input is toegevoegd. Ik geef het event mee en check of er daadwerkelijk iets is geupload door middel van het if statement. Ik kijk of er iets in de event.target.files zit, zo ja dan pak ik deze file en maak ik hier een object URL van door middel van de methode `URL.createObjectURL()` en tot slot zet ik de `img.src` gelijk aan de nieuwe `imgSrc`.
 
-* What third party API's did you find that could be implemented in your project? Why did you choose your specific API? Based on documentation? Based on ease of use?
-* Did the API hav exactly the data you were looking for or did you need to combine multiple API calls?
-* If you are using a third-party API how does it work? Do you need extensive authentication to interact with it?
+## The public API
+Ik heb voor een public API gekozen voor een API die een adress genereerd bij het invoeren van een postcode en huisnummer. Dit heb ik toegevoegd aan het formulier.
+
+Ik heb voor deze API gekozen omdat het belangrijk is dat mensen weten waar je woont bij het vinden van hulp of een ouderen. 
+
+Code:
+```js
+adressButton.addEventListener('click', async () => {
+  if (zipCode.value && houseNumber.value) {
+    zipCode.value.toUpperCase();
+    fetch(
+      `https://api.postcodedata.nl/v1/postcode/?postcode=${zipCode.value}&streetnumber=${houseNumber.value}&ref=domeinnaam.nl&type=json`
+    )
+      .then((response) => response.json())
+      .then((apiData) => {
+        const data = apiData;
+        if (data.status === 'error') {
+          errorMessage.textContent = 'Adress is onjuist';
+        }
+        if (data.status === 'ok') {
+          city.textContent = data.details[0].city;
+          street.textContent = data.details[0].street;
+          zipCodeText.textContent = data.details[0].postcode;
+          province.textContent = data.details[0].province;
+
+          cityInput.value = data.details[0].city;
+          streetInput.value = data.details[0].street;
+          zipCodeTextInput.value = data.details[0].postcode;
+          provinceInput.value = data.details[0].province;
+        }
+      })
+      .catch((error) => {
+        throw error;
+      });
+  }
+});
+```
+Ik heb een button waarmee je een adress kan genereren, hierna maak ik een fetch call en voer ik hier de postcode en het huisnummer in. Hierna zet ik alle data die ik terugkrijg om in html. 
